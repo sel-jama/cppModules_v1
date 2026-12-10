@@ -1,21 +1,16 @@
-# C++ Modules 05–09
+# C++ Modules 05–09 · Curriculum index
 
-> C++ · 42 curriculum
+> **Checkout status**  
+> The five module entries are Git links. This repository has no `.gitmodules` file mapping those links to remotes, so a normal clone does not contain the exercise sources.
 
-The second part of the 42 C++ module series, covering exceptions, casts, templates, and the standard template library.
-
-![Modules 05–09. A topic index for the second half of the C++ module series.](docs/project-diagram.svg)
-
-## Module guide
-
-| Module | Curriculum topic |
-| --- | --- |
+| Module | Subject |
+| :-- | :-- |
 | 05 | Exceptions |
-| 06 | C++ casts |
+| 06 | Casts |
 | 07 | Templates |
-| 08 | Templated containers, iterators, and algorithms |
-| 09 | STL containers in practice |
+| 08 | Containers, iterators, and algorithms |
+| 09 | Choosing and using STL containers |
 
-## Checkout status
+To inspect the recorded entries in a local clone, run `git ls-tree HEAD`. An entry with mode `160000` records a commit in another repository.
 
-This repository contains Git links for modules 05–09 without a `.gitmodules` mapping. The exercise sources are unavailable in a normal clone, so this checkout currently serves as an index. [C++ Modules 00–04](https://github.com/sel-jama/cppModules_v0) includes exercise sources and build examples.
+For browsable source and a first build, open [C++ Modules 00–04](https://github.com/sel-jama/cppModules_v0).
